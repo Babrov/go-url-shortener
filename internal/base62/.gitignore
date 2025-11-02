@@ -1,0 +1,50 @@
+# Binaries for programs and plugins
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+
+# Build output
+/bin/
+/build/
+/dist/
+/out/
+
+# Dependency directories
+vendor/
+Godeps/
+pkg/
+
+# Go tool cache (if present in repo)
+**/pkg/mod/
+
+# Coverage and test output
+coverage.out
+coverage.html
+*.coverprofile
+
+# Generated files (adjust if you commit generated code)
+*_gen.go
+
+# Go workspace (if you don't want to commit)
+go.work
+
+# Environment and secrets
+.env
+.env.*.local
+.env.local
+
+# Logs and temp files
+*.log
+*.tmp
+tmp/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
